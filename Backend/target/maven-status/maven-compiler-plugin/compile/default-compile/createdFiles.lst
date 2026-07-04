@@ -1,0 +1,5 @@
+com\example\backend\repository\MemberRepository.class
+com\example\backend\controller\MemberController.class
+com\example\backend\service\MemberService.class
+com\example\backend\MemberBackendApplication.class
+com\example\backend\model\Member.class
